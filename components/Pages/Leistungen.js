@@ -8,6 +8,7 @@ import TextSvgText from '../TextSvgText/TextSvgText'
 import TrustElements from '../TrustElements/TrustElements'
 import ButtonToContactForm from '../ButtonToContactForm/ButtonToContactForm'
 import BlogPreview from '../BlogPreview/BlogPreview'
+import ChristmasAnnouncement from '../Announcement/ChristmasAnnouncment'
 
 export default function LeistungenPage() {
   return (
@@ -15,6 +16,7 @@ export default function LeistungenPage() {
       <Headline>
         Herzlich Willkommen bei den Nordlichtern in Halstenbek
       </Headline>
+      <ChristmasAnnouncement />
       <ButtonToContactForm />
       <AboutUs>
         Ihre <span>Ansprechpartner</span> in Halstenbek rund um das Thema
@@ -49,7 +51,7 @@ const Headline = styled.h1`
   font-size: 2em;
 `
 
-const AboutUs = styled.section`
+export const AboutUs = styled.section`
   background-color: var(--infoBox-color-lightgrey);
   text-align: center;
   border-radius: 10px;
